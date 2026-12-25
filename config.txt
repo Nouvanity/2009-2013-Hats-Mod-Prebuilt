@@ -1,0 +1,38 @@
+# no-hats-bgum configuration: keep only cosmetics released 2009-2013
+# (generated for use with the current database.csv and nhcustom2 v6)
+
+keep
+
+# Keep every cosmetic dated 2009-01-01 through 2013-12-31
+date:2009-01-01/2013-12-31
+
+# Work around the CSV/path collision limitation in keep mode: these models are
+# shared with a 2017 hat (the path regex for hardhat.* also matches yeti_hardhat.*).
+path:yeti_hardhat
+
+# Force the following newer cosmetics invisible instead of letting no-hats-bgum
+# replace them with default headgear (prevents phantom headgear):
+erase hat:"^Last Laugh$"
+erase hat:"^Masked Fiend$"
+erase hat:"^Sidekick's Side Slick$"
+erase hat:"^Fuel Injector$"
+erase hat:"^Bacteria Blocker$"
+erase hat:"^Speedy Scoundrel$"
+erase hat:"^Wise Whiskers$"
+erase hat:"^Dead'er Alive$"
+erase hat:"^Goblineer$"
+erase hat:"^Corpus Christi Cranium$"
+erase hat:"^Particulate Protector$"
+erase hat:"^Deadbeats$"
+erase hat:"^Impish Ears$"
+erase hat:"^Candy Cantlers$"
+erase hat:"^Eyequarium$"
+erase hat:"^Scariest Mask EVER$"
+erase hat:"^Goalkeeper$"
+erase hat:"^Festive Frames$"
+erase hat:"^Clown's Cover-Up$"
+erase hat:"^Cozy Cover-Up$"
+erase hat:"^Battle Music$"
+erase hat:"^Brimstone$"
+erase hat:"^Horrible Horns$"
+erase hat:"^Eye-See-You$"
